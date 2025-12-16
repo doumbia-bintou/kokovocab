@@ -1,0 +1,249 @@
+/* --- Variables et Réinitialisation --- */
+:root {
+    --c-primaire: #FF9800; /* Orange accueillant */
+    --c-secondaire: #4CAF50; 
+    --c-texte-fonce: #3E2723; /* Marron foncé pour contraste */
+    --c-fond-clair: #FFFDE7;
+}
+
+body {
+    font-family: 'Comic Sans MS', 'Roboto', 'Arial', sans-serif; 
+    margin: 0;
+    padding: 0;
+    background-color: var(--c-fond-clair);
+    color: var(--c-texte-fonce);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* --- En-tête et Contrôles (Identique) --- */
+header {
+    background-color: var(--c-primaire);
+    color: white;
+    padding: 15px 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    font-size: 2.2em;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px rgba(0, 0, 0, 0.2);
+}
+
+#controls select {
+    padding: 10px 15px;
+    margin: 0 8px;
+    border-radius: 12px;
+    border: 3px solid white;
+    font-size: 1.1em;
+    cursor: pointer;
+    background-color: #FFECB3;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Zone de Découverte (Nouveau Focus) --- */
+main {
+    flex-grow: 1;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#zone-decouverte {
+    width: 100%;
+    max-width: 800px;
+    cursor: pointer; /* Indique l'interactivité */
+    padding: 10px;
+}
+
+#image-container {
+    width: 90%;
+    max-width: 400px;
+    height: 300px;
+    margin: 10px auto;
+    border: 8px solid var(--c-secondaire); /* Bordure colorée et épaisse */
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    background-color: white;
+    transition: transform 0.2s ease;
+}
+
+#zone-decouverte:active #image-container {
+    transform: scale(0.98); /* Petit feedback de clic/toucher */
+}
+
+#image-cible {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* Nom de l'élément (le plus important) */
+#nom-element-container {
+    margin: 20px 0;
+}
+
+#nom-element {
+    font-size: 4.5em; /* TRÈS GRAND pour les petits */
+    font-weight: 900;
+    color: var(--c-texte-fonce);
+    margin: 0;
+}
+
+#consigne-decouverte {
+    font-size: 1.2em;
+    color: gray;
+}
+
+
+/* --- Styles Spécifiques à l'Arabe (RTL) --- */
+[dir="rtl"] #nom-element {
+    direction: rtl; 
+}
+
+/* Règle pour les petits écrans */
+@media (max-width: 600px) {
+    #image-container {
+        height: 200px;
+    }
+    #nom-element {
+        font-size: 3em;
+    }
+}
+
+/* --- Footer --- */
+footer {
+    background-color: var(--c-texte-fonce);
+    color: white;
+    padding: 10px 0;
+    font-size: 0.8em;
+    margin-top: auto;
+/* --- Variables et Réinitialisation --- */
+:root {
+    --c-primaire: #FF9800; /* Orange accueillant */
+    --c-secondaire: #4CAF50; 
+    --c-texte-fonce: #3E2723; /* Marron foncé pour contraste */
+    --c-fond-clair: #FFFDE7;
+}
+
+body {
+    font-family: 'Comic Sans MS', 'Roboto', 'Arial', sans-serif; 
+    margin: 0;
+    padding: 0;
+    background-color: var(--c-fond-clair);
+    color: var(--c-texte-fonce);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* --- En-tête et Contrôles (Identique) --- */
+header {
+    background-color: var(--c-primaire);
+    color: white;
+    padding: 15px 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    font-size: 2.2em;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px rgba(0, 0, 0, 0.2);
+}
+
+#controls select {
+    padding: 10px 15px;
+    margin: 0 8px;
+    border-radius: 12px;
+    border: 3px solid white;
+    font-size: 1.1em;
+    cursor: pointer;
+    background-color: #FFECB3;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Zone de Découverte (Nouveau Focus) --- */
+main {
+    flex-grow: 1;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#zone-decouverte {
+    width: 100%;
+    max-width: 800px;
+    cursor: pointer; /* Indique l'interactivité */
+    padding: 10px;
+}
+
+#image-container {
+    width: 90%;
+    max-width: 400px;
+    height: 300px;
+    margin: 10px auto;
+    border: 8px solid var(--c-secondaire); /* Bordure colorée et épaisse */
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    background-color: white;
+    transition: transform 0.2s ease;
+}
+
+#zone-decouverte:active #image-container {
+    transform: scale(0.98); /* Petit feedback de clic/toucher */
+}
+
+#image-cible {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* Nom de l'élément (le plus important) */
+#nom-element-container {
+    margin: 20px 0;
+}
+
+#nom-element {
+    font-size: 4.5em; /* TRÈS GRAND pour les petits */
+    font-weight: 900;
+    color: var(--c-texte-fonce);
+    margin: 0;
+}
+
+#consigne-decouverte {
+    font-size: 1.2em;
+    color: gray;
+}
+
+
+/* --- Styles Spécifiques à l'Arabe (RTL) --- */
+[dir="rtl"] #nom-element {
+    direction: rtl; 
+}
+
+/* Règle pour les petits écrans */
+@media (max-width: 600px) {
+    #image-container {
+        height: 200px;
+    }
+    #nom-element {
+        font-size: 3em;
+    }
+}
+
+/* --- Footer --- */
+footer {
+    background-color: var(--c-texte-fonce);
+    color: white;
+    padding: 10px 0;
+    font-size: 0.8em;
+    margin-top: auto;
+}

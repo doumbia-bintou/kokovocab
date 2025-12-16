@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kôkô Vocab - Mode Découverte Multilingue</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body id="app-body" dir="ltr">
+    <header>
+        <h1>🦁🍍 Kôkô Vocab</h1>
+        <div id="controls">
+            <select id="select-categorie" onchange="initialiserJeu()">
+                <option value="animaux">Animaux 🐘</option>
+                <option value="fruits">Fruits 🍍</option>
+                <option value="legumes">Légumes 🥕</option>
+            </select>
+            <select id="select-langue" onchange="initialiserJeu()">
+                <option value="fr">Français</option>
+                <option value="en">English</option>
+                <option value="ar">العربية</option>
+            </select>
+        </div>
+    </header>
+
+    <main>
+        
+        <div id="zone-decouverte" onclick="demarrerNouveauTour()">
+            
+            <div id="image-container">
+                <img id="image-cible" src="placeholder.png" alt="Objet à deviner">
+            </div>
+            
+            <div id="nom-element-container">
+                <p id="nom-element">Cliquez ici pour commencer !</p>
+            </div>
+            
+            <p id="consigne-decouverte">Touche l'écran pour découvrir le mot suivant.</p>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Kôkô Vocab</p>
+    </footer>
+
+    <audio id="son-succes" src="succes.mp3"></audio>
+    <audio id="son-echec" src="echec.mp3"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
